@@ -1,4 +1,4 @@
-# Product
+# Gradient — Product
 
 <!-- impeccable:product-schema 1 -->
 

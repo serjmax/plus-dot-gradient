@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-09-22T00:00:00+02:00",
-  "title": "Design System: Dot Field",
+  "title": "Design System: Gradient",
   "extensions": {
     "colorMeta": {
       "canvas-night": {"role":"neutral","displayName":"Canvas Night","canonical":"#07080d","tonalRamp":["#07080d","#11131c","#202332","#383c50","#565b72","#7c8196","#b4b7c5","#f2f3f7"]},
@@ -94,7 +94,7 @@
   ],
   "narrative": {
     "northStar":"The Floating Aura Instrument",
-    "overview":"Dot Field is a canvas-first creative tool with one floating, continuous glass panel. The dark canvas stays dominant; the controls feel like a precise translucent instrument suspended above it. White information, restrained violet-to-indigo accents and fine white-alpha rules carry the hierarchy. The approved visual authority is Aura component 8442B (https://www.aura.build/component/8442B), preserved locally in /Users/sergeymaximov/.codex/attachments/03183e65-c732-46be-b325-4f80bdfdb9f4/Pasted text.txt. Its glass material and violet gradients are intentional exceptions to generic warnings against glassmorphism or purple gradients.",
+    "overview":"Gradient is a canvas-first creative tool with one floating, continuous glass panel. The dark canvas stays dominant; the controls feel like a precise translucent instrument suspended above it. White information, restrained violet-to-indigo accents and fine white-alpha rules carry the hierarchy. The approved visual authority is Aura component 8442B (https://www.aura.build/component/8442B), preserved locally in /Users/sergeymaximov/.codex/attachments/03183e65-c732-46be-b325-4f80bdfdb9f4/Pasted text.txt. Its glass material and violet gradients are intentional exceptions to generic warnings against glassmorphism or purple gradients.",
     "keyCharacteristics":["One floating glass shell over an uninterrupted dark canvas.","Bricolage Grotesque throughout, with compact labels and tabular values.","Violet/indigo reserved for interactive emphasis; white and cool gray carry content.","Flat internal sections separated by hairlines, never nested cards.","Persistent export actions and a mobile bottom sheet sized for real touch use."],
     "rules":[
       {"name":"The Aura Exception Rule","body":"The approved Aura reference intentionally permits restrained glass and violet-to-indigo gradients; do not “correct” them into flat graphite or another accent color.","section":"colors"},

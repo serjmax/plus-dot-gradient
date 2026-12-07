@@ -1,5 +1,5 @@
 ---
-name: Dot Field
+name: Gradient
 description: Aura-inspired glass control panel for a canvas-first SVG studio
 colors:
   canvas-night: "#07080d"
@@ -83,13 +83,13 @@ components:
     padding: "3px 7px"
 ---
 
-# Design System: Dot Field
+# Design System: Gradient
 
 ## Overview
 
 **Creative North Star: "The Floating Aura Instrument"**
 
-Dot Field is a canvas-first creative tool with one floating, continuous glass panel. The dark canvas stays dominant; the controls feel like a precise translucent instrument suspended above it. White information, restrained violet-to-indigo accents and fine white-alpha rules carry the hierarchy.
+Gradient is a canvas-first creative tool with one floating, continuous glass panel. The dark canvas stays dominant; the controls feel like a precise translucent instrument suspended above it. White information, restrained violet-to-indigo accents and fine white-alpha rules carry the hierarchy.
 
 The approved visual authority is [Aura component 8442B](https://www.aura.build/component/8442B), preserved locally in `/Users/sergeymaximov/.codex/attachments/03183e65-c732-46be-b325-4f80bdfdb9f4/Pasted text.txt`. Its glass material and violet gradients are intentional exceptions to generic warnings against glassmorphism or purple gradients.
 

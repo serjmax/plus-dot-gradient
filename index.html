@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>dots</title>
+<title>Gradient</title>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -593,7 +593,7 @@ canvas{
   <button id="panel-grip" class="panel-grip" type="button" aria-expanded="true">Скрыть настройки</button>
 
   <nav class="side-rail" aria-label="Разделы редактора">
-    <img class="rail-logo" src="sign.svg" alt="dots">
+    <img class="rail-logo" src="sign.svg" alt="Gradient">
     <span class="rail-divider" aria-hidden="true"></span>
     <button class="rail-button" type="button" data-workspace-tab="pro" aria-pressed="true" title="База">
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"></rect><path d="M8 9h8M8 13h5M8 17h7"></path></svg><span>База</span>
@@ -2151,7 +2151,7 @@ function exportVideo(button,statusElement) {
     let url = URL.createObjectURL(blob);
     let link = document.createElement("a");
     link.href = url;
-    link.download = `dot-field.${videoType.extension}`;
+    link.download = `gradient.${videoType.extension}`;
     document.body.appendChild(link);
     link.click();
     link.remove();
@@ -2232,7 +2232,7 @@ function exportSVG() {
   let url = URL.createObjectURL(blob);
   let link = document.createElement("a");
   link.href = url;
-  link.download = "dot-field.svg";
+  link.download = "gradient.svg";
   document.body.appendChild(link);
   link.click();
   link.remove();
